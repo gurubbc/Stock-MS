@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: StockMS
+# the name with which it will be registered in eureka server
+
+# Tomcat details
+server:
+  port: 4569
+
+#Eureka details for registry
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:4567/eureka/
+# The URL of eureka server   
+
+
